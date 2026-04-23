@@ -77,3 +77,12 @@ a review of the state of the art up to 2022. Therm Sci Eng Prog. 2022;33:101380.
 This project was supervised by Professor Anthony Phillips at Queen Mary
 University of London. The analysis conventions follow those established by
 Bermúdez-García et al. (2017) and Pérez-Sánchez et al. (2018).
+
+
+## Decleration on the use of AI
+Generative artificial intelligence tools were used to remove and replace any mention of the researched materials within the code, 
+including the renaming of variables and comments. 
+
+
+
+
