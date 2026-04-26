@@ -13,7 +13,7 @@ Undergraduate Final Year Project
 School of Physics and Astronomy, Queen Mary University of London 
 Centre for Condensed Matter Physics
 Supervisor: Professor Anthony Phillips  
-Academic Year: 2024–25
+Academic Year: 2025-26
 
 ---
 
